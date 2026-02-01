@@ -1,0 +1,1 @@
+export { useDebateSimulation } from './useDebateSimulation'

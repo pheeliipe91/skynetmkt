@@ -1,0 +1,36 @@
+{
+  "name": "skynetmkt",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:seed": "tsx scripts/seed.ts",
+    "db:health": "tsx -e \"import db from './src/lib/db'; db.healthCheck().then(r => { console.log(r); process.exit(r.ok ? 0 : 1) })\""
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "pg": "^8.18.0",
+    "playwright": "^1.58.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "socket.io": "^4.7.4",
+    "socket.io-client": "^4.7.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.15.7",
+    "@types/node": "^20",
+    "@types/pg": "^8.16.0",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/uuid": "^9.0.8",
+    "autoprefixer": "^10.0.1",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5"
+  }
+}
