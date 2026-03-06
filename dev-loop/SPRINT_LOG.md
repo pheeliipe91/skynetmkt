@@ -70,7 +70,7 @@
 #### Monetização (skynet-strategist)
 - **Pricing:**
   - Free: 3 discussões/dia
-  - Pro: $29/mês
+  - Pro: $19/mês
   - Team: $79/seat
   - Enterprise: $499+
 - **ICP #1:** Freelancer de mídia paga brasileiro

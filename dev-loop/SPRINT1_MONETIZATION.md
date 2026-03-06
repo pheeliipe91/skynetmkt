@@ -15,7 +15,7 @@
 - **Watermark** nos exports
 - **Sem API**
 
-### Pro — $29/mês (ou $290/ano = 2 meses grátis)
+### Pro — $19/mês (ou $190/ano = 2 meses grátis)
 - Discussões ilimitadas
 - Histórico completo (30 dias)
 - Alertas ilimitados (Telegram + Email)
@@ -96,7 +96,7 @@ Por que paga:
 - Antecipa movimentos de competidores
 - "Ferramenta de inteligência" no budget de software
 
-Valor: Pro ($29/mês) ou Team
+Valor: Pro ($19/mês) ou Team
 ```
 
 ---
@@ -130,7 +130,7 @@ Foco: Iterar com feedback, lançar público
 - Free users ativos: 250
 - Conversões Pro: 15 ($435)
 - Conversões Team: 1 ($237)
-- Churn Pro: 1 (-$29)
+- Churn Pro: 1 (-$19)
 
 Receita: ~$643 MRR
 Custo estimado: $400
@@ -226,13 +226,13 @@ Resultado: +$5,701
 ### Gatilhos de Upgrade
 ```
 1. "Você atingiu o limite de 3 discussões hoje"
-   [Ver mais amanhã] [Upgrade - $29/mês]
+   [Ver mais amanhã] [Upgrade - $19/mês]
 
 2. "Esta discussão tem 12 horas. Histórico Pro vai até 30 dias."
    [Upgrade para ver histórico completo]
 
 3. "Alerta configurado! Free users recebem 1/dia. Pro = ilimitado."
-   [Ficar no free] [Upgrade - $29/mês]
+   [Ficar no free] [Upgrade - $19/mês]
 
 4. "CriticAI acabou de DESTRUIR a campanha da Adidas!"
    "🔒 Discussão completa disponível para Pro"
@@ -341,7 +341,7 @@ $5k-20k/mês potencial
 
 **Lançar com:**
 - Free: 3 discussões/dia, 24h histórico
-- Pro: $29/mês (preço psicológico < $30)
+- Pro: $19/mês (preço psicológico < $20)
 - Team: $79/seat (mín 3)
 - Enterprise: $499+
 

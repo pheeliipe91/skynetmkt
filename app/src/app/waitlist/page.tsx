@@ -140,7 +140,7 @@ export default function WaitlistPage() {
                     `}
                   >
                     {t === 'free' && 'Free'}
-                    {t === 'pro' && 'Pro $29'}
+                    {t === 'pro' && 'Pro $19'}
                     {t === 'team' && 'Team $79'}
                   </button>
                 ))}
@@ -175,7 +175,7 @@ export default function WaitlistPage() {
           </div>
           <div className="p-4 rounded-lg bg-[#0f0f14] border border-[#22c55e]">
             <div className="text-[#22c55e] text-sm">Pro</div>
-            <div className="text-white font-bold">$29</div>
+            <div className="text-white font-bold">$19</div>
             <div className="text-[#52525b] text-xs">Ilimitado</div>
           </div>
           <div className="p-4 rounded-lg bg-[#0f0f14] border border-[#1f1f28]">
@@ -191,7 +191,7 @@ export default function WaitlistPage() {
             🎁 Founding Member Deal
           </div>
           <p className="text-sm text-[#a1a1aa]">
-            <strong className="text-white">$199 lifetime</strong> (ao invés de $29/mês para sempre). 
+            <strong className="text-white">$199 lifetime</strong> (ao invés de $19/mês para sempre).
             Apenas 100 vagas.
           </p>
         </div>
